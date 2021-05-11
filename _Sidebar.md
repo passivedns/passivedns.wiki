@@ -1,2 +1,7 @@
-- title1
-- title2
+* [Home](https://github.com/Dadard29/PassiveDNS/wiki)
+* [Architecture](https://github.com/Dadard29/PassiveDNS/wiki/Architecture)
+  * [Database](https://github.com/Dadard29/PassiveDNS/wiki/Database)
+  * [API](https://github.com/Dadard29/PassiveDNS/wiki/API)
+  * [Scheduler](https://github.com/Dadard29/PassiveDNS/wiki/Scheduler)
+  * [Web Frontend](https://github.com/Dadard29/PassiveDNS/wiki/Web-Frontend)
+* [Authors](https://github.com/Dadard29/PassiveDNS/wiki/Authors)
