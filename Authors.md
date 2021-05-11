@@ -1,0 +1,3 @@
+- Florian Charpentier <florian.charpentier@epita.fr>
+- Mah Aminata Ndiaye
+- Clothilde Saint-Denis
