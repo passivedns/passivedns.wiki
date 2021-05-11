@@ -5,3 +5,4 @@
   * [Scheduler](https://github.com/Dadard29/PassiveDNS/wiki/Scheduler)
   * [Web Frontend](https://github.com/Dadard29/PassiveDNS/wiki/Web-Frontend)
 * [Authors](https://github.com/Dadard29/PassiveDNS/wiki/Authors)
+* [License](https://github.com/Dadard29/PassiveDNS/wiki/License)
