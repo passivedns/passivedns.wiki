@@ -1,4 +1,4 @@
-# How to install the project without docker
+# How to install the project locally
 
 
 ## Database
