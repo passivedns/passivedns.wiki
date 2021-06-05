@@ -3,7 +3,7 @@ It is accessible via the API which will fill it with the domain names entered by
 
 Because our database is graph oriented, we can quickly bring out the data: 
 For 1000 domaine name: 
-## 16 minutes to add them
-## 2.75 seconds to process them
-## 23 seconds to update them
-## 25 Mb of disk space
+* 16 minutes to add them
+* 2.75 seconds to process them
+* 23 seconds to update them
+* 25 Mb of disk space
