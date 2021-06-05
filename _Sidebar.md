@@ -1,5 +1,7 @@
 * [Home](https://github.com/Dadard29/PassiveDNS/wiki)
 * [Installation](https://github.com/Dadard29/PassiveDNS/wiki/Installation)
+  * [Without docker](https://github.com/PassiveDNS/wiki/Without-Docker)
+  * [With docker](https://github.com/PassiveDNS/wiki/With-Docker)
 * [Architecture](https://github.com/Dadard29/PassiveDNS/wiki/Architecture)
   * [Database](https://github.com/Dadard29/PassiveDNS/wiki/Database)
   * [API](https://github.com/Dadard29/PassiveDNS/wiki/API)
