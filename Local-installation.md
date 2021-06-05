@@ -3,5 +3,67 @@
 
 ## Database
 
-First, start the dababase. Heads to the [ArangoDB instructions](https://www.arangodb.com/docs/stable/getting-started-installation.html) to install the database engine locally.
+First, start the database. Head to the [ArangoDB instructions](https://www.arangodb.com/docs/stable/getting-started-installation.html) to install the database engine locally. Don't forget to run the secure installation script to setup the root account. Ensure that the database is running before proceeding to the next steps.
 
+Then you need to initialize the PassiveDNS database. A script in this repository allows you to do so:
+```shell
+$~ pip install pycryptodome
+$~ python db/init.py
+```
+
+You will be guided through the initialization process. You'll need to specify some configuration, including:
+- the administrator account informations (username, mail, password)
+- the SMTP settings for mail sending (host, port...)
+
+Now, the database should be ready.
+
+## API
+
+The API needs a python3 environment. Creates a new one into the `api` folder, and install the project dependencies:
+```shell
+$~ cd api
+$~ python venv -m venv
+$~ source venv/bin/activate
+$~ pip install -r requirements.txt
+```
+
+The API also needs several environment variables to be set.
+
+| variable        | usage                                             |
+|-----------------|---------------------------------------------------|
+| ARANGO_USERNAME | database connection                               |
+| ARANGO_PASSWORD | database connection                               |
+| JWT_SECRET_KEY  | used to build JWT                                 |
+| DEBUG           | set to '1' for verbose mode, set to '0' otherwise |
+
+You can write all those variables to an `.env` file et export them before starting the API
+```shell
+$~ cat .env
+export ARANGO_USERNAME=<username>
+export ARANGO_PASSWORD=<password>
+export JWT_SECRET_KEY=<key>
+export DEBUG=1
+$~ source .env
+```
+
+Then, you can start the API service
+```shell
+$~ python main.py
+```
+
+The API should be reachable on localhost with port 8080.
+
+## Front
+
+The front needs an [NPM](https://docs.npmjs.com/getting-started) environment.
+
+First, install the dependencies of the project.
+```shell
+$~ cd front
+$~ npm install
+```
+
+Then , run the project.
+```shell
+$~ npm run serve
+```
