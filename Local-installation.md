@@ -67,3 +67,5 @@ Then , run the project.
 ```shell
 $~ npm run serve
 ```
+
+Checkout http://localhost:8081 on your browser to use the application.
