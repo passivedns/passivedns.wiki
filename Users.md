@@ -1,3 +1,14 @@
+## Type of Users 
+
+On this application, we make the difference between users and administrators.
+Users will have access to all domain names and all information relating to them. He will also have the possibility to add new domain names to monitor.
+They can also delete them. But beware, only those they have added! not those of others!
+
+Administrators for their part will be able to monitor domain names, receive add and delete domain names, add new users (registration part).
+
+
+Note: even if you have not added a domain name (added by one of your colleagues) you will still receive alerts.
+
 ## Registration
 
 You have two ways to create an account on this application.
