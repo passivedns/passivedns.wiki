@@ -37,6 +37,20 @@ $~ docker-compose build --build-arg HOST=http://<HOST_ADDRESS>:<PORT_EXPOSED>
 
 ## Run
 
+Edit the `env/db.env` file and change the `root` password for the database.
+```
+ARANGO_ROOT_PASSWORD=<password>
+```
+
+Edit the `env/api.env` file. You need to change the `ARANGO_PASSWORD` with the credential you set up previously. Change the `JWT_KEY`. Set the `DB_HOST` with the value `http://db:8529`.
+```
+ARANGO_USERNAME=passive_dns_user
+ARANGO_PASSWORD=<db_password>
+JWT_SECRET_KEY=<jwt_key>
+DB_HOST=http://db:8529
+DEBUG=0
+```
+
 Finally, you can run the entire project:
 ```
 $~ docker-compose up
