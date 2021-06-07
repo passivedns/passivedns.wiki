@@ -39,11 +39,13 @@ The API also needs several environment variables to be set.
 You can write all those variables to an `.env` file et export them before starting the API
 ```shell
 $~ cat .env
-export ARANGO_USERNAME=<username>
-export ARANGO_PASSWORD=<password>
-export JWT_SECRET_KEY=<key>
-export DEBUG=1
+ARANGO_USERNAME=<username>
+ARANGO_PASSWORD=<password>
+JWT_SECRET_KEY=<key>
+DEBUG=1
+$~ set -a
 $~ source .env
+$~ set +a
 ```
 
 Then, you can start the API service
