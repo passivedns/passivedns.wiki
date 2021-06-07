@@ -12,6 +12,7 @@ $~ python db/init.py
 ```
 
 You will be guided through the initialization process. You'll need to specify some configuration, including:
+- the database password
 - the administrator account informations (username, mail, password)
 - the SMTP settings for mail sending (host, port...)
 
@@ -36,17 +37,17 @@ The API also needs several environment variables to be set.
 
 | variable        | usage                                             |
 |-----------------|---------------------------------------------------|
-| ARANGO_USERNAME | database connection                               |
-| ARANGO_PASSWORD | database connection                               |
+| ARANGO_USERNAME | database user (default is `passive_dns_user`)     |
+| ARANGO_PASSWORD | database password                                 |
 | JWT_SECRET_KEY  | used to build JWT                                 |
 | DEBUG           | set to '1' for verbose mode, set to '0' otherwise |
 
-You can write all those variables to an `.env` file et export them before starting the API
+You can edit the `./env/api.env` file et export it before starting the API.
 ```shell
 $~ cat .env
-ARANGO_USERNAME=<username>
-ARANGO_PASSWORD=<password>
-JWT_SECRET_KEY=<key>
+ARANGO_USERNAME=passive_dns_user
+ARANGO_PASSWORD=<db_password>
+JWT_SECRET_KEY=<jwt_key>
 DEBUG=1
 $~ set -a
 $~ source .env
