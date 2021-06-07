@@ -15,6 +15,11 @@ You will be guided through the initialization process. You'll need to specify so
 - the administrator account informations (username, mail, password)
 - the SMTP settings for mail sending (host, port...)
 
+This python script will generate a javascript file, to be used to initialize the database. Execute it into the database engine:
+```
+arangosh --javascript.execute _init_db_tmp.js
+```
+
 Now, the database should be ready.
 
 ## API
