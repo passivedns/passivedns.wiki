@@ -2,17 +2,22 @@
 
 A `docker-compose` file is available, to run the components all at once. A few steps are still required.
 
-## Database script
+## Initialization script
 
-The database needs an initialization script in order to be built. Run the python utility `init.py` to generate this script:
+The images need configured environments in order to be run. Those are stored in the `env/` folder.
+
+The python utility `db/init.py` allows you to configure those environment in an interactive way.
 ```
 $~ pip install pycryptodome
 $~ python db/init.py
 ```
 
 You will be guided through the initialization process. You'll need to specify some configuration, including:
+- the database setup
 - the administrator account informations (username, mail, password)
-- the SMTP settings for mail sending (host, port...)
+- the SMTP settings for the default mail channel (host, port...)
+- the scheduler setup
+...
 
 ## Build
 
@@ -37,21 +42,7 @@ $~ docker-compose build --build-arg HOST=http://<HOST_ADDRESS>:<PORT_EXPOSED>
 
 ## Run
 
-Edit the `env/db.env` file and change the `root` password for the database.
-```
-ARANGO_ROOT_PASSWORD=<password>
-```
-
-Edit the `env/api.env` file. You need to change the `ARANGO_PASSWORD` with the credential you set up previously. Change the `JWT_KEY`. Set the `DB_HOST` with the value `http://db:8529`.
-```
-ARANGO_USERNAME=passive_dns_user
-ARANGO_PASSWORD=<db_password>
-JWT_SECRET_KEY=<jwt_key>
-DB_HOST=http://db:8529
-DEBUG=0
-```
-
-Finally, you can run the entire project:
+You can run the entire project:
 ```
 $~ docker-compose up
 ```
