@@ -37,10 +37,13 @@ The API also needs several environment variables to be set.
 
 | variable        | usage                                             |
 |-----------------|---------------------------------------------------|
-| ARANGO_USERNAME | database user (default is `passive_dns_user`)     |
-| ARANGO_PASSWORD | database password                                 |
+| ARANGO_USERNAME | database connection                               |
+| ARANGO_PASSWORD | database connection                               |
 | JWT_SECRET_KEY  | used to build JWT                                 |
 | DEBUG           | set to '1' for verbose mode, set to '0' otherwise |
+| VERSION         | the last tag used in the code                     |
+| COMMIT_SHA      | the last commit                                   |
+| JOB_URL         | the url of the gitlab pipeline                    |
 
 You can edit the `./env/api.env` file et export it before starting the API.
 ```shell
