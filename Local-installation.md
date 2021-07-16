@@ -35,15 +35,16 @@ $~ pip install -r requirements.txt
 
 The API also needs several environment variables to be set.
 
-| variable        | usage                                             |
-|-----------------|---------------------------------------------------|
-| ARANGO_USERNAME | database connection                               |
-| ARANGO_PASSWORD | database connection                               |
-| JWT_SECRET_KEY  | used to build JWT                                 |
-| DEBUG           | set to '1' for verbose mode, set to '0' otherwise |
-| VERSION         | the last tag used in the code                     |
-| COMMIT_SHA      | the last commit                                   |
-| JOB_URL         | the url of the gitlab pipeline                    |
+| variable        | usage                                             | example                                 |
+|-----------------|---------------------------------------------------|-----------------------------------------|
+| ARANGO_USERNAME | database connection                               | root                                    |
+| ARANGO_PASSWORD | database connection                               | password                                |
+| DB_HOST         | database connection                               | http://localhost:8529                   |
+| JWT_SECRET_KEY  | used to build JWT                                 | jwt_key                                 |
+| DEBUG           | set to '1' for verbose mode, set to '0' otherwise | 1                                       |
+| VERSION         | the last tag used in the code                     | local                                   |
+| COMMIT_SHA      | the last commit                                   | sha                                     |
+| JOB_URL         | the url of the build pipeline                     | http://github.com/PassiveDNS/PassiveDNS |
 
 You can edit the `./env/api.env` file et export it before starting the API.
 ```shell
