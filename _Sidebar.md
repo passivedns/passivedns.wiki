@@ -14,3 +14,5 @@
   * [Alerts](https://github.com/Dadard29/PassiveDNS/wiki/Alerts)
 * [Authors](https://github.com/Dadard29/PassiveDNS/wiki/Authors)
 * [License](https://github.com/Dadard29/PassiveDNS/wiki/License)
+* [Known issues](https://github.com/PassiveDNS/PassiveDNS/wiki/Known-issues)
+  * [Migrate database older than 1.0.1](https://github.com/PassiveDNS/PassiveDNS/wiki/Migrate-database-older-than-1.0.1)
