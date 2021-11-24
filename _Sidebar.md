@@ -15,5 +15,6 @@
 * [Known issues](https://github.com/PassiveDNS/PassiveDNS/wiki/Known-issues)
   * [Migrate database older than 1.0.1](https://github.com/PassiveDNS/PassiveDNS/wiki/Migrate-database-older-than-1.0.1)
   * [Migrate environnement than 1.0.1](https://github.com/PassiveDNS/PassiveDNS/wiki/Migrate-to-1.0.1-environnement)
+  * [Front build failed](https://github.com/PassiveDNS/PassiveDNS/wiki/Front-Build-Failed)
 * [Authors](https://github.com/Dadard29/PassiveDNS/wiki/Authors)
 * [License](https://github.com/Dadard29/PassiveDNS/wiki/License)
