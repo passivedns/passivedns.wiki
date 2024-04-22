@@ -7,7 +7,10 @@ A `docker-compose` file is available, to run the components all at once. A few s
 The images need configured environments in order to be run. Those are stored in the `env/` folder.
 
 The python utility `db/init.py` allows you to configure those environment in an interactive way.
-```
+You need a python3 environment:
+```shell
+$~ python -m venv .venv
+$~ source .venv/bin/activate
 $~ pip install pycryptodome
 $~ python db/init.py
 ```
@@ -20,6 +23,20 @@ You will be guided through the initialization process. You'll need to specify so
 ...
 
 ## Build
+
+### Development
+
+If you want to improve or debug the application, you can follow these steps to access a development environment:
+First build and run the application (the front will not start, as intended):
+```
+$~ docker-compose -f docker-compose-dev.yml build
+$~ docker-compose -f docker-compose-dev.yml run
+```
+Then either by docker CLI or using Docker Desktop, head into the `exec` of the front container:
+```
+$~ npm install
+$~ npm run dev
+```
 
 ### Local
 
