@@ -1,26 +1,11 @@
 # How to install the project with Docker
 
-A `docker-compose` file is available, to run the components all at once. A few steps are still required.
+A `docker-compose` and a `docker-compose-dev` file is available, to run the components all at once. A few steps are still required.
 
 ## Initialization script
 
-The images need configured environments in order to be run. Those are stored in the `env/` folder.
-
-The python utility `db/init.py` allows you to configure those environment in an interactive way.
-You need a python3 environment:
-```shell
-$~ python -m venv .venv
-$~ source .venv/bin/activate
-$~ pip install pycryptodome
-$~ python db/init.py
-```
-
-You will be guided through the initialization process. You'll need to specify some configuration, including:
-- the database setup
-- the administrator account informations (username, mail, password)
-- the SMTP settings for the default mail channel (host, port...)
-- the scheduler setup
-...
+The images need configured environments in order to be run. 
+You can set them up in the `docker-compose-dev.yml`.
 
 ## Build
 
@@ -32,11 +17,24 @@ First build and run the application (the front will not start, as intended):
 $~ docker-compose -f docker-compose-dev.yml build
 $~ docker-compose -f docker-compose-dev.yml run
 ```
+
+You need to create a first admin user in order to be able to access the web app:
+Then either by docker CLI or using Docker Desktop, head into the `exec` of the api container:
+```
+$~ bash
+$~ /docker-entrypoint.sh create-user [USERNAME] [PASSWORD] [EMAIL] --admin
+```
+Replacing each [] with you credentials.
+
 Then either by docker CLI or using Docker Desktop, head into the `exec` of the front container:
 ```
 $~ npm install
 $~ npm run dev
 ```
+
+You can access the app using `http://localhost:8081/`
+Once you are logged in, you can setup the default channel, create new channels, invite new users or setup a scheduler.
+
 
 ### Local
 
