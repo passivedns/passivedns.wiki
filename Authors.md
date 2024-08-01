@@ -1,3 +1,0 @@
-- Florian Charpentier <florian.charpentier@epita.fr>
-- Mah Aminata Ndiaye <Mah-Aminata.Ndiaye@epita.fr>
-- Clotilde Saint-Denis <Clotilde.saint-denis@epita.fr>
